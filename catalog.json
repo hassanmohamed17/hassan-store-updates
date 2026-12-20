@@ -26,10 +26,11 @@
       "id": "masrofi",
       "name": "مصروفي",
       "tagline": "مصاريفك اليومية في مكان واحد",
-      "version": "1.1",
-      "coming_soon": true,
-      "article_url": "",
-      "icon": "icons/masrofi.png"
+      "version": "1.2",
+      "article_url": "https://github.com/hassanmohamed17/masroufi-updates/releases/latest",
+      "icon": "icons/masrofi.png",
+      "package": "com.hassan.masroufi",
+      "code": 3
     }
   ]
 }
