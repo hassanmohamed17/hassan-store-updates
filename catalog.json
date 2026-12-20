@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "updated": "2026-12-20",
+  "apps": [
+    {
+      "id": "yalla-kora",
+      "name": "يلا كورة",
+      "tagline": "نتائج المباريات والترتيب، لحظة بلحظة",
+      "package": "com.hassan.matchresults",
+      "version": "2.12",
+      "code": 23,
+      "article_url": "https://yallakora-app.blogspot.com/2026/12/yalla-kora-app-download.html",
+      "icon": "icons/yalla-kora.png"
+    },
+    {
+      "id": "alaa",
+      "name": "آلاء القرآن",
+      "tagline": "مصحف وأذكار وسبحة، من غير نت",
+      "package": "com.rafiq.muslim",
+      "version": "57",
+      "code": 57,
+      "article_url": "https://github.com/hassanmohamed17/alaa-quran/releases/latest",
+      "icon": "icons/alaa.png"
+    },
+    {
+      "id": "masrofi",
+      "name": "مصروفي",
+      "tagline": "مصاريفك اليومية في مكان واحد",
+      "version": "1.1",
+      "coming_soon": true,
+      "article_url": "",
+      "icon": "icons/masrofi.png"
+    }
+  ]
+}
