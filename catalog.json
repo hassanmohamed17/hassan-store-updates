@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "apps": [
     {
       "id": "yalla-kora",
       "name": "يلا كورة",
       "tagline": "نتائج المباريات والترتيب، لحظة بلحظة",
       "package": "com.hassan.matchresults",
-      "version": "2.12",
-      "code": 23,
+      "version": "2.13",
+      "code": 24,
       "article_url": "https://yallakora-app.blogspot.com/2026/12/yalla-kora-app-download.html",
       "icon": "icons/yalla-kora.png"
     },
