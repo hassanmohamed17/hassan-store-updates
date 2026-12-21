@@ -26,11 +26,11 @@
       "id": "masrofi",
       "name": "مصروفي",
       "tagline": "مصاريفك اليومية في مكان واحد",
-      "version": "1.2",
+      "version": "1.3",
       "article_url": "https://masroufe-app.blogspot.com/2026/12/blog-post.html",
       "icon": "icons/masrofi.png",
       "package": "com.hassan.masroufi",
-      "code": 3
+      "code": 4
     }
   ]
 }
